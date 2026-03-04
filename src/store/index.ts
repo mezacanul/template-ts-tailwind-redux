@@ -1,9 +1,10 @@
 import { configureStore } from "@reduxjs/toolkit";
-import contentReducer from "./features/contentSlice";
+import defaultSliceReducer from "./features/defaultSlice";
+// import defaultSlice from "./features/defaultSlice";
 
 export const store = configureStore({
     reducer: {
-        content: contentReducer,
+        default: defaultSliceReducer,
     },
 });
 
